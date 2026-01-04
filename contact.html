@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - Kopi Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>☕ Kopi Nusantara</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h2>Hubungi Kami</h2>
+        <p>Kami Siap Membantu Anda</p>
+    </section>
+
+    <main class="container">
+        <section id="contact-section">
+            <h2 class="section-title">Informasi Kontak</h2>
+            <div class="two-column-layout">
+            <div class="column-info">
+                <div class="contact-info-box">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h3>Alamat</h3>
+                            <p>Jl. Kopi Raya No. 123<br>Kabupaten Buleleng, Bali <br>Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h3>Telepon</h3>
+                            <p>+62 812-3456-7890<br>+62 361-234567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@kopinusantara.com<br>order@kopinusantara.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <div>
+                            <h3>Jam Operasional</h3>
+                            <p>Senin - Jumat: 08:00 - 22:00<br>Sabtu - Minggu: 09:00 - 23:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-media">
+                    <h3>Ikuti Kami</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column-form">
+                <h2 class="section-title">Kirim Pesan</h2>
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap *</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+62 812-xxxx-xxxx">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subjek</label>
+                        <select id="subject" name="subject">
+                            <option value="">-- Pilih Subjek --</option>
+                            <option value="order">Pemesanan Produk</option>
+                            <option value="question">Pertanyaan Umum</option>
+                            <option value="partnership">Kemitraan</option>
+                            <option value="complaint">Keluhan</option>
+                            <option value="other">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Pesan *</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter">
+                            Saya ingin menerima informasi promo dan update terbaru
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="map-section">
+            <h2 class="section-title">Lokasi Kami</h2>
+            <div class="map-container">
+                <img src="assets/lokasi-map.png" alt="Lokasi Kopi Nusantara" class="map-img">
+                <p class="map-caption">Jl. Gatot Kaca, Banjar Tegal, Kec. Buleleng, Kabupaten Buleleng, Bali </p>
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3>Apakah bisa pesan online?</h3>
+                    <p>Ya, kami melayani pemesanan online melalui website, WhatsApp, atau email. Pengiriman tersedia ke seluruh Indonesia.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Berapa minimal order untuk pembelian?</h3>
+                    <p>Untuk pembelian retail, tidak ada minimal order. Untuk pembelian grosir (di atas 5kg), kami memberikan harga khusus.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah tersedia kopi dalam bentuk biji atau bubuk?</h3>
+                    <p>Kami menyediakan kedua pilihan. Anda bisa memilih kopi dalam bentuk biji utuh atau sudah digiling sesuai kebutuhan.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Bagaimana cara penyimpanan kopi yang baik?</h3>
+                    <p>Simpan kopi di tempat kering, sejuk, dan terhindar dari sinar matahari langsung. Gunakan wadah kedap udara untuk menjaga kesegaran.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Kopi Nusantara</h3>
+                <p>Menyajikan kopi terbaik Indonesia untuk Anda</p>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <p>📞 +62 812-3456-7890</p>
+                <p>📧 info@kopinusantara.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Alamat</h3>
+                <p>Jl. Gatot Kaca, Banjar Tegal, Kec. Buleleng<br>Kabupaten Buleleng, Bali </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Kopi Nusantara. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
